@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Profil Diri — Muhammad Rafif Mughni" />
+  <title>Muhammad Rafif Mughni</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav>
+  <a href="index.html" class="nav-logo">Rafif</a>
+  <ul class="nav-links">
+    <li><a href="index.html" class="active">Home</a></li>
+    <li><a href="personal.html">Personal</a></li>
+    <li><a href="keluarga.html">Keluarga</a></li>
+    <li><a href="teman.html">Teman</a></li>
+    <li><a href="hobi.html">Hobi</a></li>
+  </ul>
+</nav>
+
+<div class="page-wrapper">
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-portrait">🧑‍💻</div>
+      <div>
+        <div class="hero-eyebrow">Mahasiswa Teknik Informatika</div>
+        <h1>
+          Muhammad<br>
+          <strong>Rafif Mughni</strong>
+        </h1>
+        <p class="hero-desc">
+          Seorang mahasiswa informatika yang bersemangat dalam dunia pengembangan web dan teknologi. Dan saya juga seorang professional event berpengalaman yang berdedikasi untuk menciptakan pengalaman yang mulus dan memukau bagi setiap audiens. 
+        </p>
+        <a href="personal.html" class="btn-primary">
+          Kenali Saya → 
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+
+    <p class="eyebrow fade-up">Tentang Saya</p>
+    <h2 class="section-title fade-up">Selayang <strong>Pandang</strong></h2>
+    <p class="section-sub fade-up">Gambaran singkat identitas dan latar belakang saya</p>
+
+    <div class="highlight-box fade-up">
+      <p>
+        Nama saya <strong style="color:var(--ivory);">Muhammad Rafif Mughni</strong>, lahir di Bogor pada 9 Deseember 2006.
+        Saat ini saya menempuh pendidikan di <strong style="color:var(--ivory);">Politeknik Negeri Jakarta</strong> dengan jurusan <strong style="color:var(--ivory);">Teknik Informatika</strong>.
+        Ketertarikan saya pada dunia komputer dan pemrograman dimulai sejak TK, dan terus tumbuh
+        seiring waktu menjadi passion yang saya tekuni setiap hari.
+      </p>
+    </div>
+
+    <div class="card-grid">
+      <div class="card fade-up">
+        <div class="card-icon">🎓</div>
+        <h3>Pendidikan</h3>
+        <p>Mahasiswa aktif Teknik Informatika di Politeknik Negeri Jakarta. Mendalami web development, database, serta dasar-dasar aplikasi mobile.</p>
+      </div>
+      <div class="card fade-up">
+        <div class="card-icon">⚡</div>
+        <h3>Visi</h3>
+        <p>Menjadi software developer yang mengutamakan kualitas kode, estetika antarmuka, dan dampak nyata bagi pengguna.</p>
+      </div>
+      <div class="card fade-up">
+        <div class="card-icon">🛠️</div>
+        <h3>Keahlian</h3>
+        <p>Mempunyai keterampilan menengah dalam HTML, CSS, dan JavaScript dasar. Cepat beradaptasi dengan teknologi baru dan berorientasi pada solusi.</p>
+      </div>
+    </div>
+
+    <div class="s-divider fade-up"><span>Jelajahi</span></div>
+
+    <div class="card-grid">
+      <a href="personal.html" style="text-decoration:none;">
+        <div class="card" style="cursor:pointer; text-align:center;">
+          <div class="card-icon">👤</div>
+          <h3>Informasi Personal</h3>
+          <p>Data diri, riwayat pendidikan, dan kemampuan teknis saya secara lengkap.</p>
+        </div>
+      </a>
+      <a href="keluarga.html" style="text-decoration:none;">
+        <div class="card" style="cursor:pointer; text-align:center;">
+          <div class="card-icon">👨‍👩‍👧‍👦</div>
+          <h3>Informasi Keluarga</h3>
+          <p>Mengenal keluarga yang selalu menjadi fondasi semangat saya.</p>
+        </div>
+      </a>
+      <a href="teman.html" style="text-decoration:none;">
+        <div class="card" style="cursor:pointer; text-align:center;">
+          <div class="card-icon">🤝</div>
+          <h3>Teman & Sekitar</h3>
+          <p>Orang-orang terdekat yang memberikan warna dalam kehidupan saya.</p>
+        </div>
+      </a>
+      <a href="hobi.html" style="text-decoration:none;">
+        <div class="card" style="cursor:pointer; text-align:center;">
+          <div class="card-icon">🎯</div>
+          <h3>Hobi & Minat</h3>
+          <p>Kegiatan yang saya cintai dan tekuni di luar kesibukan akademik.</p>
+        </div>
+      </a>
+    </div>
+
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2025 &nbsp;<strong>Muhammad Rafif Mughni</strong>&nbsp; — Tugas Besar 1 &nbsp;|&nbsp; Teknik Informatika</p>
+</footer>
+
+<script>
+  const io = new IntersectionObserver(entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
